@@ -10,3 +10,4 @@
 - [2026-12-22 · Hey Momo 内测免费 Token（帖称登录送 5000 万）](2026-12-22-hey-momo-free-tokens.md) —— 内测 Agent 福利转述，官网未挂说明、未注册核实，到账为准
 - [2026-12-22 · Google Antigravity 手机 App 免费云端环境](2026-12-22-antigravity-mobile-cloud-vm.md) —— 产品与免费 Remote Agents 已核实，4核15G/98G 规格为帖子自测未核实
 - [2026-12-24 · MegaSeek 免费 DeepSeek V4.1 Flash 每日 1 亿 Token](2026-12-24-megaseek-deepseek-free-100m-tokens.md) —— 官网核实额度口径、免绑卡，未注册实测
+- [2026-12-24 · Google Express 免费 Gemini 接入 Claude Code](2026-12-24-google-express-gemini-to-claude-code.md) —— vertex-openai 转 OpenAI 接口+路由转发，方法链未实测
