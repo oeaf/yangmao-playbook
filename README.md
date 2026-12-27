@@ -13,3 +13,4 @@
 - [2026-12-24 · Google Express 免费 Gemini 接入 Claude Code](2026-12-24-google-express-gemini-to-claude-code.md) —— vertex-openai 转 OpenAI 接口+路由转发，方法链未实测
 - [2026-12-24 · iPhone 新注册 Gmail：Gemini Pro 2.5 折 3 个月 + 1 个 Apple ID 给多个 Google 账号付款](2026-12-24-iphone-new-gmail-gemini-pro-discount-multi-account-apple-id.md) —— 11 个谷歌系 App 入口分别给不同账号订阅，用户提供未实测，强行激活教程待补
 - [2026-12-25 · Croli Early Access 免费积分（帖称合计 9100 分）](2026-12-25-croli-early-access-free-credits.md) —— 官网核实积分口径、等候名单审核，未注册实测
+- [2026-12-27 · WorldQuant University 免费在线硕士（金融工程 / 战略 AI 与创新）](2026-12-27-worldquant-university-free-masters.md) —— 官网核实免学费全网课，金融工程帖称 12-29 截止、战略 AI 1-5 截止，未申请实测
