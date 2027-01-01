@@ -38,3 +38,9 @@ Google Cloud 的 Express Mode（Gemini Enterprise Agent Platform，原 Vertex AI
 
 - Google Cloud 官方文档（Express Mode 概览）：https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview
 - 用户提供原始情报（2026-12-10）：链接与领取步骤如上
+
+## 2027-01-01 更新（@Wangdaso 实测帖）
+
+- 资格自查法：登录领取入口后，页面出现「快速模式（Express Mode）」即该账号有资格，没出现就是不符合（不是所有 Gmail 都有）。
+- 开通流程实测：点快速模式等约 1 分钟初始化完成，再创建 API Key 即可；发帖人称普通 Gmail 已成功拿到 Key。
+- 到期不开通 Billing 只停服务、不自动转付费（与上文一致）。
