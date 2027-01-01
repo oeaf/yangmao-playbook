@@ -15,3 +15,4 @@
 - [2026-12-25 · Croli Early Access 免费积分（帖称合计 9100 分）](2026-12-25-croli-early-access-free-credits.md) —— 官网核实积分口径、等候名单审核，未注册实测
 - [2026-12-27 · WorldQuant University 免费在线硕士（金融工程 / 战略 AI 与创新）](2026-12-27-worldquant-university-free-masters.md) —— 官网核实免学费全网课，金融工程帖称 12-29 截止、战略 AI 1-5 截止，未申请实测
 - [2026-12-29 · AWS Builder Center 免费沙盒：每周 8 小时真实 AWS 环境](2026-12-29-aws-builder-center-free-sandbox.md) —— 免绑卡免付费账户，官方核实口径，未注册实测
+- [2027-01-01 · OquMail 自有域名免费企业邮箱（15 箱×5GB，含 IMAP/API）](2027-01-01-oqumail-free-domain-email-15-mailboxes.md) —— 官网核实口径、免绑卡需手机号，公司约半年新、未注册实测，改 MX 前先核现有转发
