@@ -19,3 +19,4 @@
 - [2027-01-01 · Apify 免费档：每月循环 $5 额度](2027-01-01-apify-free-5usd-monthly.md) —— 纯邮箱免卡，AWS 美东机房出口非家宽，发帖人自述实测
 - [2027-01-01 · DeployVera 免费常驻容器](2027-01-01-deployvera-free-always-on-container.md) —— 免卡不限时不休眠，AUP 禁代理出口，发帖人自述实测
 - [2027-01-01 · 美国 ITIN $0 官费 DIY + IDNYC 免费市卡 / 新泽西 $24 非驾驶 ID](2027-01-01-itin-diy-zero-fee-idnyc-nj-id.md) —— IRS/NYC/NJ 官方口径已核，IDNYC 免费延至 2027-12-31，未实测申请
+- [2027-01-02 · mobilerun 免费云手机：每月 60 分钟安卓/20 分钟 iPhone + 1GB 家宽流量 + 500 AI 积分](2027-01-02-mobilerun-free-cloud-phone.md) —— 官方定价页核实口径，免费档共享家宽池非专属 IP，发帖人自述已领，未注册实测
